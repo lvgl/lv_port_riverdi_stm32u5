@@ -1227,7 +1227,10 @@
 /** 3D texture */
 #define LV_USE_3DTEXTURE 0
 
-/** Animated image */
+/** Animated image
+ *
+ *  Enable: LV_USE_IMAGE
+ */
 #define LV_USE_ANIMIMG 1
 
 /** Arc */
@@ -1251,7 +1254,10 @@
 /** Button matrix */
 #define LV_USE_BUTTONMATRIX 1
 
-/** Calendar */
+/** Calendar
+ *
+ *  Enable: LV_USE_BUTTONMATRIX, LV_USE_FLEX
+ */
 #define LV_USE_CALENDAR 1
 
 #if LV_USE_CALENDAR
@@ -1315,10 +1321,16 @@
 /** String for December */
 #define LV_DECEMBER_STR "December"
 
-/** Header with arrow buttons */
+/** Header with arrow buttons
+ *
+ *  Enable: LV_USE_BUTTON, LV_USE_LABEL, LV_USE_FLEX
+ */
 #define LV_USE_CALENDAR_HEADER_ARROW 1
 
-/** Header with dropdowns */
+/** Header with dropdowns
+ *
+ *  Enable: LV_USE_DROPDOWN, LV_USE_FLEX
+ */
 #define LV_USE_CALENDAR_HEADER_DROPDOWN 1
 
 /** Chinese calendar */
@@ -1362,7 +1374,10 @@
 
 #endif /*LV_USE_FFMPEG*/
 
-/** GIF decoder */
+/** GIF decoder
+ *
+ *  Enable: LV_USE_IMAGE
+ */
 #define LV_USE_GIF 0
 
 #if LV_USE_GIF
@@ -1423,7 +1438,10 @@
 
 #endif /*LV_USE_IME_PINYIN*/
 
-/** Keyboard */
+/** Keyboard
+ *
+ *  Enable: LV_USE_BUTTONMATRIX, LV_USE_TEXTAREA
+ */
 #define LV_USE_KEYBOARD 1
 
 /** Label */
@@ -1460,7 +1478,7 @@
 
 /** Message box
  *
- *  Enable: LV_USE_LABEL
+ *  Enable: LV_USE_FLEX, LV_USE_IMAGE, LV_USE_LABEL
  */
 #define LV_USE_MSGBOX 1
 
@@ -1476,7 +1494,10 @@
  */
 #define LV_USE_ROLLER 1
 
-/** Scale */
+/** Scale
+ *
+ *  Enable: LV_USE_LINE, LV_USE_IMAGE
+ */
 #define LV_USE_SCALE 1
 
 /** Slider
@@ -1494,10 +1515,16 @@
 
 #endif /*LV_USE_SPAN*/
 
-/** Spinbox */
+/** Spinbox
+ *
+ *  Enable: LV_USE_TEXTAREA
+ */
 #define LV_USE_SPINBOX 1
 
-/** Spinner */
+/** Spinner
+ *
+ *  Enable: LV_USE_ARC
+ */
 #define LV_USE_SPINNER 1
 
 /** Switch */
@@ -1518,7 +1545,10 @@
 /** Table */
 #define LV_USE_TABLE 1
 
-/** Tabview */
+/** Tabview
+ *
+ *  Enable: LV_USE_BUTTON, LV_USE_LABEL, LV_USE_FLEX
+ */
 #define LV_USE_TABVIEW 1
 
 /** Tileview */
@@ -1726,11 +1756,8 @@
 
 #endif /*LV_USE_NUTTX_MOUSE*/
 
-#if LV_USE_PROFILER_BUILTIN
 /** Write the built-in profiler output to a file instead of the console. */
 #define LV_USE_NUTTX_TRACE_FILE 0
-
-#endif /*LV_USE_PROFILER_BUILTIN*/
 
 #if LV_USE_NUTTX_TRACE_FILE
 /** Profiler trace file path */
@@ -2048,6 +2075,8 @@
 
 /** Periodically collect CPU, FPS and memory statistics and optionally show them in an
  *  on-screen overlay.
+ *
+ *  Enable: LV_USE_LABEL, LV_USE_OBSERVER
  */
 #define LV_USE_SYSMON 1
 
@@ -2475,7 +2504,7 @@
 #if LV_BUILD_DEMOS
 /** Benchmark demo
  *
- *  Enable: LV_FONT_MONTSERRAT_14, LV_FONT_MONTSERRAT_20, LV_FONT_MONTSERRAT_24, LV_FONT_MONTSERRAT_26, LV_USE_DEMO_WIDGETS
+ *  Enable: LV_USE_TABLE, LV_USE_FLEX, LV_USE_IMAGE, LV_USE_LABEL, LV_FONT_MONTSERRAT_14, LV_FONT_MONTSERRAT_20, LV_FONT_MONTSERRAT_24, LV_FONT_MONTSERRAT_26, LV_USE_DEMO_WIDGETS
  */
 #define LV_USE_DEMO_BENCHMARK 1
 
@@ -2493,10 +2522,16 @@
 
 #endif /*LV_USE_GLTF*/
 
-/** Keypad and encoder demo */
+/** Keypad and encoder demo
+ *
+ *  Enable: LV_USE_BUTTON, LV_USE_BUTTONMATRIX, LV_USE_CALENDAR, LV_USE_CHECKBOX, LV_USE_DROPDOWN, LV_USE_FLEX, LV_USE_KEYBOARD, LV_USE_LABEL, LV_USE_MSGBOX, LV_USE_ROLLER, LV_USE_SLIDER, LV_USE_SPINBOX, LV_USE_SWITCH, LV_USE_TABLE, LV_USE_TABVIEW, LV_USE_TEXTAREA
+ */
 #define LV_USE_DEMO_KEYPAD_AND_ENCODER 0
 
-/** Music player demo */
+/** Music player demo
+ *
+ *  Enable: LV_USE_FLEX, LV_USE_GRID, LV_USE_IMAGE, LV_USE_IMAGEBUTTON, LV_USE_LABEL, LV_USE_SLIDER
+ */
 #define LV_USE_DEMO_MUSIC 0
 
 #if LV_USE_DEMO_MUSIC
@@ -2520,11 +2555,14 @@
 /** Renders each drawing primitive for visual comparison.
  *  Requires a display of at least 480x272.
  *
- *  Enable: LV_USE_GRID
+ *  Enable: LV_USE_ARC, LV_USE_CANVAS, LV_USE_IMAGE, LV_USE_LABEL, LV_USE_LINE, LV_USE_GRID
  */
 #define LV_USE_DEMO_RENDER 0
 
-/** Stress demo */
+/** Stress demo
+ *
+ *  Enable: LV_USE_ARC, LV_USE_BAR, LV_USE_BUTTON, LV_USE_CALENDAR, LV_USE_CHART, LV_USE_CHECKBOX, LV_USE_DROPDOWN, LV_USE_FLEX, LV_USE_KEYBOARD, LV_USE_LABEL, LV_USE_MSGBOX, LV_USE_ROLLER, LV_USE_SCALE, LV_USE_SLIDER, LV_USE_SPINBOX, LV_USE_SWITCH, LV_USE_TABLE, LV_USE_TABVIEW, LV_USE_TEXTAREA, LV_USE_TILEVIEW
+ */
 #define LV_USE_DEMO_STRESS 0
 
 /** Vector graphic demo
@@ -2533,7 +2571,10 @@
  */
 #define LV_USE_DEMO_VECTOR_GRAPHIC 0
 
-/** Widgets demo */
+/** Widgets demo
+ *
+ *  Enable: LV_USE_ARC, LV_USE_BUTTON, LV_USE_CALENDAR, LV_USE_CHART, LV_USE_CHECKBOX, LV_USE_DROPDOWN, LV_USE_FLEX, LV_USE_GRID, LV_USE_IMAGE, LV_USE_KEYBOARD, LV_USE_LABEL, LV_USE_SCALE, LV_USE_SLIDER, LV_USE_SWITCH, LV_USE_TABVIEW, LV_USE_TEXTAREA
+ */
 #define LV_USE_DEMO_WIDGETS 1
 
 /** Flex layout demo */
